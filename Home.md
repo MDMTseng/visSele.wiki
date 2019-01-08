@@ -1,0 +1,6 @@
+- Surface go 1800x1200 (217PPI)
+- **500px = 58.691mm = 0.117382 mm/perPixel**
+- screen width= 1800x0.117382=211.2876mm(500x500px)
+    - direct measure screen width is... 21cm
+- screen height= 1200x0.117382=140.8584mm .
+    - direct measure screen height is... 13.55cm
